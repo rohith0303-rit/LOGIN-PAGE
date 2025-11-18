@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>WED PASS — Celebrate Love, Not Waste</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Scan-line hologram -->
+<div class="scan-line"></div>
+
+<!-- Big rotating QR hologram -->
+<div class="big-qr-bg"></div>
+
+<!-- Floating QR particles -->
+<div class="qr-particles"></div>
+
+<main class="page">
+  <section class="card">
+
+    <div class="left">
+      <span class="badge">Welcome Back</span>
+
+      <h1 class="wed-title">WED PASS</h1>
+      <p class="subtitle">Celebrate Love, Not Waste.</p>
+
+      <div class="login-box">
+        <input placeholder="Enter your Name">
+        <input placeholder="Enter your Email" type="email">
+        <input placeholder="Enter your Phone Number" type="tel">
+        <input placeholder="Enter Password" type="password">
+        <button class="cta">Get Started →</button>
+        <div class="signin">Already have an account? <a href="#">Sign in</a></div>
+      </div>
+    </div>
+
+    <aside class="right">
+      <div class="feature">
+        <h3>Smart QR Invitations</h3>
+        <p>Send guests a QR pass and track attendance in real time.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Reduce Food Waste</h3>
+        <p>Cook based on actual attendance — donate extra to NGOs easily.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Event Management</h3>
+        <p>Guests, vendors, logistics — all in one place.</p>
+      </div>
+    </aside>
+
+  </section>
+</main>
+
+<script>
+// Floating micro QR particles
+const cont = document.querySelector('.qr-particles');
+for(let i=0;i<36;i++){
+  let p=document.createElement('div');
+  p.className='frag';
+  p.style.left=Math.random()*100+'%';
+  p.style.top=Math.random()*100+'%';
+  cont.appendChild(p);
+}
+</script>
+
+</body>
+</html>
